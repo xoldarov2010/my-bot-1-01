@@ -1,0 +1,55 @@
+{
+  "users": {
+    "1014187063": {
+      "id": 1014187063,
+      "username": "tuwunarsz",
+      "firstName": "Rasulbek",
+      "language": "uz",
+      "joinedAt": "2026-04-16T09:43:29.343Z"
+    },
+    "5994390459": {
+      "id": 5994390459,
+      "username": "cswuz",
+      "firstName": "Ulug'bek",
+      "language": "uz",
+      "joinedAt": "2026-04-16T09:08:35.171Z"
+    },
+    "6711743040": {
+      "id": 6711743040,
+      "username": "xoldarov_vip",
+      "firstName": "Xoldarov",
+      "language": "ru",
+      "joinedAt": "2026-04-16T09:09:36.933Z"
+    },
+    "5849556708": {
+      "id": 5849556708,
+      "username": "mister_ulugbek1",
+      "firstName": "ࣩࣩ Ulugʻbek ࣧࣧࣧ ~์์ ¤๋ࣩࣩࣩࣩࣩࣩࣩࣩࣩࣩࣩࣩࣩࣩࣧࣧࣧࣧࣧࣧࣧࣧࣧࣧࣧ͜͡~์์์์์์์์์์์์",
+      "language": "uz",
+      "joinedAt": "2026-04-16T09:27:42.887Z"
+    },
+    "7811972879": {
+      "id": 7811972879,
+      "username": "mllvv8",
+      "firstName": "г/а !",
+      "language": "uz",
+      "joinedAt": "2026-04-16T10:05:14.859Z"
+    }
+  },
+  "stats": {
+    "totals": {
+      "downloads": 20,
+      "musicSearches": 5,
+      "broadcasts": 5,
+      "users": 5
+    },
+    "perDay": {
+      "2026-04-16": {
+        "users": 5,
+        "downloads": 20,
+        "musicSearches": 5,
+        "broadcasts": 5
+      }
+    }
+  }
+}

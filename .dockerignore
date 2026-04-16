@@ -1,7 +1,0 @@
-node_modules
-.env
-bot-data.json
-.git
-.gitignore
-gitignore.txt
-npm-debug.log
