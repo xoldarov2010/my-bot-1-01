@@ -1,0 +1,16 @@
+{
+  "name": "social-video-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for downloading videos and identifying music from social media links",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "dotenv": "^16.5.0",
+    "form-data": "^4.0.5",
+    "node-fetch": "^3.3.2",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
